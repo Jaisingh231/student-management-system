@@ -20,7 +20,8 @@ A REST API to manage student records. Spring Security protects the endpoints, an
 ## ✨ Features
 
 - Add, view, update and delete students
-- Role-based access control
+- Role-based access control (ADMIN and CUSTOMER)
+- Customers can add records and update their own information
 - Data stored in MySQL
 
 ## 🛠️ Tech Stack
@@ -37,10 +38,10 @@ A REST API to manage student records. Spring Security protects the endpoints, an
 
 | Method | Endpoint | Description | Access |
 |---|---|---|---|
-| GET | `/api/students` | Get all students | ADMIN, USER |
-| GET | `/api/students/{id}` | Get a student by ID | ADMIN, USER |
-| POST | `/api/students` | Add a student | ADMIN |
-| PUT | `/api/students/{id}` | Update a student | ADMIN |
+| GET | `/api/students` | Get all students | ADMIN, CUSTOMER |
+| GET | `/api/students/{id}` | Get a student by ID | ADMIN, CUSTOMER |
+| POST | `/api/students` | Add a student | ADMIN, CUSTOMER |
+| PUT | `/api/students/{id}` | Update a student | ADMIN, CUSTOMER (own info only) |
 | DELETE | `/api/students/{id}` | Delete a student | ADMIN |
 
 ## 🚀 Getting Started
